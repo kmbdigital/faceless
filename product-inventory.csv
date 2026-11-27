@@ -1,6 +1,6 @@
 Category,Product,Type,Platform,Price,Status,Orders/Students,Known Gross Revenue,Years,Where assets live,Notes
-Pinterest,Pinning Foundations,Course,ClickFunnels -> ThriveCart,$37,Live (TC),206 students,"$7,467",2019-2023,"TC Academy; Drive: Pinning Foundations Course / Graphics / transcripts",Best seller ever. CF $7322 + TC $145
-Pinterest,Pinning Automation (Tailwind),Course + upsell,ClickFunnels -> ThriveCart,$77,Live (TC),40 students,"$2,799",2019-2022,"TC Academy; Drive: Pinning Automation Course Videos & Sales Pages",Mostly sold as upsell to Foundations
+Pinterest,Pinning Foundations,Course,ClickFunnels -> ThriveCart,$37,Live (TC),206 students,"$7,467",2019-2023,TC Academy; Drive: Pinning Foundations Course / Graphics / transcripts,Best seller ever. CF $7322 + TC $145
+Pinterest,Pinning Automation (Tailwind),Course + upsell,ClickFunnels -> ThriveCart,$77,Live (TC),40 students,"$2,799",2019-2022,TC Academy; Drive: Pinning Automation Course Videos & Sales Pages,Mostly sold as upsell to Foundations
 Pinterest,28-Point Pinterest Audit Checklist,Order bump,ClickFunnels -> ThriveCart,$17,Live (TC),48 students,$119+ (bundled w/ Foundations),2020-2022,TC Academy,Most revenue counted inside Foundations bundle line
 Pinterest,Pinterest Acceleration Strategy Call,1:1 call,ClickFunnels,$197,Retired,1,$197,2019,—,
 Pinterest,Pin Ads Primer Workshop,Workshop,ClickFunnels,~$47-84,Retired (CF closed),12 buyers,~$796 (LTV),2021,"Drive: Pin Ads Primer Workshop, Pin Ads Primer.zip",
@@ -16,18 +16,18 @@ Pinterest,Clean Up Your Pinterest & Tailwind Quarterly,Product/service,?,?,Retir
 Pinterest,"Lead magnets: Pin Ads Pre-Launch Roadmap, Pinterest Affiliate 6-Step, Build Your Profile in 5 Steps, Holiday LMs",Freebies,?,Free,Retired,?,$0,2020-2022,Drive folders,
 Summits,Launch Made Simple Audio Summit Vol. 1,Micro audio summit,Hello Audio,Free/?,Archived,?,?,Jan 2022,Hello Audio; Drive: KMB Summit Files_Vol 1,
 Summits,Launch Made Simple Audio Summit Vol. 2,Micro audio summit,Hello Audio,Free/?,Archived,?,?,Mar 2022,Hello Audio; Drive: KMB Summit Files_Vol 2,
+Summits,Launch Made Simple Audio Summit Vol. 3,Micro audio summit,Hello Audio,?,UNCONFIRMED,?,?,2022-2023?,Drive: KMB VOL. 3 project tracker only,Check Hello Audio feed list
 Summits,Funnel Success Audio Summit: Traffic Edition,Micro audio summit,Systeme + Hello Audio,Free,Inactive,?,?,Mar 2024,Drive: KMB Funnel Success Summit Files_Traffic Edition,
 Summits,Funnel Success Audio Summit: Evergreen Edition,Micro audio summit,Systeme + Hello Audio,Free,Live (Systeme),?,?,Jun 2024,Drive: ..._Evergreen Edition,
 Summits,Funnel Success Audio Summit: Sales Edition + VIP Pass,Micro audio summit,Systeme + Hello Audio,VIP paid,Inactive,?,?,Oct 2024,Drive: KMB Funnel Success Summit_Sales Edition,
 Summits,Shrink Your Marketing Micro Audio Summit Vol. 1,DFY client summit,Hello Audio,?,Done,?,?,2022,Gmail/Hello Audio,Client project
 Summits,It's About Time Management Micro Audio Summit,DFY client summit,Airtable + Hello Audio,?,Done,?,?,2023,Gmail,Client project
-Summits,Micro Audio Summit system (planner/workbook/trackers/agreement/GPT email writer),Internal IP / SOPs,Drive,—,Unpackaged,—,$0,2022-2025,Drive: Audio Summit Master,Sellable asset not yet sold
-Bundles,Simplify Your Biz Bundle (+ $9 tracker add-on),Own bundle,ThriveCart,$97,Inactive,50 orders,"$4,996","Nov 2022",TC,Biggest single launch; affiliates drove ~85% of sales
+Summits,Micro Audio Summit system (planner/workbook/trackers/agreement/GPT email writer),Internal IP / SOPs,Drive,—,NOT YOURS (licensed/purchased system) - do not sell,—,$0,2022-2025,Drive: Audio Summit Master,Someone else's system - reference only
+Bundles,Simplify Your Biz Bundle (+ $9 tracker add-on),Own bundle,ThriveCart,$97,Inactive,50 orders,"$4,996",Nov 2022,TC,Biggest single launch; affiliates drove ~85% of sales
 Bundles,Build Your Biz HQ Workshop,Bundle contribution/workshop,ThriveCart,$37,Live (TC),35 orders,$37,Oct 2022,TC,
 Bundles,"Contributed to: Destini Kopp 2025, Steph Blake Simplify, BYBB, Eran's SIO Gift Bundle",Partner bundles,Systeme,—,Done,?,—,2022-2024,Systeme tags,
 Launch,Panic-Free Launch Planner,Lead magnet,Systeme,Free,Live,?,$0,2022-2024,Systeme course,
 Launch,Panic-Free Launch Analytics Tracker,Product (used as freebie),ThriveCart + Systeme,$37,Live (duplicated),421 orders (free),$0,2022-2024,TC + Systeme,Duplicated on two platforms
-Launch,Launch Strategy Intensive / launch management,Service,Off-platform,?,?,?,?,?,Drive promo emails,Clients unknown - need names
 AMM,Affiliate Marketing Mamas Membership,Membership,ThriveCart,$17/mo,Inactive,?,$0 via TC,2023,TC,
 AMM,Affiliate Marketing Toolkit,Product,ThriveCart,$27,Inactive,?,$0 via TC,2023,TC,
 AMM,Affiliate Marketing 101 (free course) + Roadmap LM,Free course,Systeme,Free,Inactive,?,$0,2023,Systeme,
@@ -42,7 +42,7 @@ Systeme,SIO Template Society,Private community,Systeme,?,Live,?,?,2024,Systeme,
 Systeme,Funnel Metrics Demystified,Product,Systeme,?,Live,?,?,2024,Systeme,
 Services,Automated Lead Machine,DFY service,ThriveCart,"$2,700",Listed,0 via TC,$0 via TC,2024,TC,Paid off-platform?
 Services,Mara Template #1 / #2 / #3,Custom client work,ThriveCart,"$1,350 each",Listed,0 via TC,$0 via TC,Dec 2023,TC,Paid off-platform?
-Services,Reclaim Your Energy funnel (Sayeda),Client funnel build,Systeme,?,Inactive,—,?,?,Systeme,
+Services,Reclaim Your Energy funnel (Sayeda),Client funnel build (one-off),Systeme,?,Inactive,—,?,?,Systeme,
 Current,Repurpose to Revenue (GPT + Solo Content System),Product,Systeme,?,Live,?,?,2025,Systeme,
 Current,AI Content to Client Starter Kit,Product,Systeme,?,Live,?,?,2026,Systeme,
 Current,"10-Minute Lead System Audit, Flood Your Funnel quiz/LM, Lead Gen Tracker, Outreach Engine, DB Reactivation demo",Lead magnets / demos,Systeme,Free,Live,?,?,2024-2026,Systeme,
